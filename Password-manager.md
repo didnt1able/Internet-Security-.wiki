@@ -1,1 +1,1 @@
-to be filled
+In this section I will be explaining how to use a password manager. There is a variety of available software and solutions for managing passwords, I will be focusing on bitwarden because it's what I use. The steps are going to be basically the same for others like Lastpass and keypass.
