@@ -1,1 +1,0 @@
-https://www.reddit.com/r/AskNetsec/comments/7qmt4x/howto_acquire_password_dumps_from_the_big_breaches/
